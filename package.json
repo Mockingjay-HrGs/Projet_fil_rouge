@@ -1,0 +1,13 @@
+{
+  "name": "Projet Fil Rouge",
+  "version": "1.0.0",
+  "main": "dist/cli/index.js",
+  "scripts": {
+    "start": "ts-node cli/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.25",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
